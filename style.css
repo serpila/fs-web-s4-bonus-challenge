@@ -1,97 +1,370 @@
-:root {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  -webkit-text-size-adjust: 100%;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
-}
-
-body {
+*{
+  box-sizing: border-box;
   margin: 0;
+  padding: 0;
+}
+
+body{
+  background-color: #FAF7F2;
+}
+.main-entry{
   display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 2rem;
+  background: url('../fs-web-s4-bonus-challenge/public/assets/iteration-1/home-banner.png') no-repeat, center/cover;
+  height: 1080px;   
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+h3{
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 42px;
 }
-
-#app {
-  max-width: 1280px;
+a{
+  text-decoration: none;
+}
+ul,li{
+  list-style-type: none;
+}
+.wrapper{
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 2rem;
+}
+
+.logo{
+width: 363px;
+height: 50px;
+margin-top: 56px;
+}
+.slogan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 3rem;
+}
+.slogan p{
+  font-family: "Satisfy", cursive;
+  font-size: 32px;
+  color: #FDC913;
+}
+
+.slogan h1{
+  color: white;
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 86px;
+  font-weight: lighter;
   text-align: center;
 }
-
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.vanilla:hover {
-  filter: drop-shadow(0 0 2em #f7df1eaa);
+.mediabreak{
+  display: none;
 }
 
-.card {
-  padding: 2em;
+.btn{
+  font-family: "Barlow", sans-serif;
+  font-size: 18px;
+  border-radius: 50px;
+  background-color: #FDC913;
+  padding: 1rem 3rem;
+  border-style: none;
+}
+.main-sec{
+background-color: white;
+}
+.main-section{
+  font-family: "Barlow", sans-serif;
+  font-size: 18px;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  padding: 2rem 0;
+}
+.main-section a{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: black;
+}
+.cards{
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 5rem auto;
+}
+.card-red{
+  flex: 2;
+}
+.card-wb{
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 1rem;
+}
+.card-red, .card-top, .card-bottom{
+  position: relative;
+}
+.cards img{
+  border-radius: 12px;
+  object-fit: cover;
+}
+.content{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: absolute;
+  inset:0;
+  padding: 2rem;
+  color: white;
+}
+.card-wb .content {
+  justify-content: space-between;
+}
+.btn-card{
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  background: white;
+  align-self: flex-start;
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  color: red;
+}
+.cards span{
+  color: red;
+  font-weight: bold;
+}
+.card-red .content h2{
+  font-family: "Quattrocento", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 68px;
+  margin-bottom: 1.5rem;
+}
+.card-red .content p{
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 20px;
+  margin-bottom: 1.5rem;
+}
+.card-top .content h3{
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 32px;
+}
+.card-bottom .content h3{
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 32px;
+  color: black;
 }
 
-.read-the-docs {
-  color: #888;
+.slogan2{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin:2rem;
+}
+.slogan2 p{
+  font-family: "Satisfy", cursive;
+  font-size: 32px;
+  color: #CE2829;
+}
+.menu{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+}
+.menu a{
+  font-family: "Barlow", sans-serif;
+  font-size: 31px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  white-space: nowrap;
+  color: black;
+  border: none;
+  border-radius: 50px;
+  padding: 1rem;
+  background-color: white;
+  transition: 0.3s;  
+}
+.menu a:hover{
+  background-color: black;
+  color: white;
+}
+.products{
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin: 3rem auto;
+}
+.products .product-item{
+  background: white;
+  border-radius: 12px;
+  padding: 3rem;
+  flex-direction: column;
+  gap: 1rem;
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
+.products .product-item h3{
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  margin-top: 3rem;
 }
-button:hover {
-  border-color: #646cff;
+.item-info {
+  display: flex;
+  justify-content: space-between;
+  font-family: "Barlow", sans-serif;
+  font-size: 16px;
+  margin-top: 1rem;
 }
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+.item-info .price{
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
+footer{
+  font-family: "Barlow", sans-serif;
+  font-size: 18px;  
+  background-color: #292929;
+  color: white;
+  
+}
+footer .wrapper{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+}
+.contact, .footer-menu, .social{
+  margin-top: 4rem;
+  margin-bottom: 2rem; 
+}
+.footer-menu, .contact{
+  line-height: 3rem;
+}
+
+.contact .contact-item img{
+  margin-right: 0.7rem;
+  
+}
+.social .social-pic{
+  display: grid;
+  grid-template-columns: repeat(3,100px);
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+.social-pic img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover; 
+  border-radius: 5px;
+}
+.footer-bottom{
+  width: 100%;
+  border-top: 1px solid #5F5F5F;
+  margin-top: 3rem;
+  justify-content: space-between;
+}
+.footer-bottom-content{
+ display: flex;
+ align-items: center;
+ padding: 2rem 0;
+}
+
+@media(max-width:768px){
+.main-entry{
+  background: url('../fs-web-s4-bonus-challenge/public/assets/iteration-1/home-banner.png');  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+}
+.logo{
+width: 250px;
+height: 50px;
+margin-top: 56px;
+}
+.slogan {
+  margin-top: 0;
+}
+.slogan p{
+  display: none;
+}
+.slogan h1{
+  font-size: 56px;
+  font-weight: 250;
+}
+.btn{
+  font-size: 12px;
+  font-weight: 600;
+}
+.mediabreak{
+  display: block;
+}
+.main-section{
+  flex-wrap: wrap;
+  justify-content: space-between;
+  
+}
+.main-section a{
+  flex: 0 0 calc(50% - 0.25rem);
+  padding: 1rem 2rem;
+}
+.cards{
+  flex-direction: column;
+}
+.cards img{
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.slogan2 {
+  text-align: center;
+}
+.menu{
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.menu a{
+  flex: 0 0 calc(50% - 1rem);
+  font-size: 20px;
+  padding: 1rem;
+  min-width: unset;
+}
+.products{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.3rem;
+}
+.product-item{
+  margin: 1rem;
+}
+footer .wrapper{
+  flex-direction: column;
+  margin-left: 2rem;
+}
+.footer-bottom .wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem;
   }
-  a:hover {
-    color: #747bff;
+  .footer-bottom p {
+    font-size: 12px;
   }
-  button {
-    background-color: #f9f9f9;
-  }
+
 }
+
+
